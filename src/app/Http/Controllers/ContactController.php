@@ -34,7 +34,7 @@ class ContactController extends Controller
     public function store(Request $request)
     {
         $tel = $request->tel1 . $request->tel2 . $request->tel3;
-        
+
         $contact = [
             'last_name' => $request->last_name,
             'first_name' => $request->first_name,
@@ -46,6 +46,7 @@ class ContactController extends Controller
             'category' => $request->category,
             'detail' => $request->detail,
         ];
+        Contact::create($contact);
         return view('thanks');
     }
 }

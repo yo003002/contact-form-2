@@ -21,8 +21,8 @@ class CreateContactsTable extends Migration
             $table->string('email');
             $table->string('tel');
             $table->string('address');
-            $table->string('building');
-            $table->string('detail');
+            $table->string('building')->nullable();
+            $table->text('detail');
             $table->timestamps();
         });
     }
