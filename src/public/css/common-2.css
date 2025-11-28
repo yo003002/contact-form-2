@@ -1,0 +1,54 @@
+.header {
+    border-bottom: 2px solid #f1ece6;
+}
+
+.header__inner {
+    margin: 0 auto;
+    padding: 20px 15px;
+    max-width: 1230px;
+}
+
+.header-utilities {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__right {
+    margin-right: 20px;
+}
+
+.header-nav__item {
+    width: 100%;
+}
+
+.header__logo {
+    color: #8b7969;
+    text-decoration: none;
+    font-size: 30px;
+    margin: 0 auto;
+    font-family: "Lora", serif;
+}
+
+.header-utilities nav {
+    width: 18%;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-nav__link {
+    color: #8b7969;
+    text-decoration: none;
+}
+
+.header-nav__button {
+    border: none;
+    color: #8b7969;
+    background: transparent;
+    font-size: 16px;
+    cursor: pointer;
+}
