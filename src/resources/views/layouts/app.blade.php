@@ -25,7 +25,7 @@
                         <li class="header-nav__item">
                             <form class="form" action="/logout" method="post">
                                 @csrf
-                                <button class="header-nav__button" type="submit">ログアウト</button>
+                                <button class="header-nav__button" type="submit">logout</button>
                             </form>
                         </li>
                         @endif

@@ -1,4 +1,4 @@
-# Contact-form（FashionablyLate）
+# FashionablyLate（Contact-form）
 
 ## Dockerビルド
 - git clone git@github.com:yo003002/contact-form.git
@@ -25,3 +25,4 @@
 - nginx 1.21.1
 
 ## ER図
+- ![ER図](image.png)
