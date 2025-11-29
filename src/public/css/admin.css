@@ -1,0 +1,155 @@
+/* ヘッダー */
+.admin__content {
+    max-width: 1230px;
+    margin: 0 auto;
+    padding: 30px 15px;
+}
+
+.admin__heading {
+    text-align: center;
+    color: #8b7969;
+    font-size: 20px;
+    font-family: "Lora", serif;
+}
+
+.admin__heading h2 {
+    font-weight: lighter;
+}
+
+
+
+/* サーチフォーム */
+.search-form {
+    margin: 0 auto;
+    width: 90%;
+}
+
+.search-form__item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.search-form__item-input {
+    width: 30%;
+    background-color: #fbfbfb;
+    border: 2px solid #e9e4e1;
+    color: #c9beb5;
+    outline: none;
+    padding: 0 10px;
+}
+
+
+
+/* 性別・種類・日付の共通 */
+.select {
+    background-color: #f4f4f4;
+    border: 2px solid #e9e4e1;
+    color: #928172;
+}
+
+
+
+
+.search-form__item-select--gender {
+    width: 8%;
+    padding: 10px;
+}
+
+.search-form__item-select {
+    width: 18%;
+    padding: 10px;
+}
+
+.search-form__item-date {
+    padding: 10px;
+}
+
+
+/* 検索ボタン */
+.search-form__button-submit {
+    padding: 10px;
+    width: 85px;
+    background: #82756a;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    height: 100%;
+}
+
+
+/* リセットボタン */
+.search-form__button-reset {
+    padding: 10px;
+    background: #d9c6b5;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* テーブル */
+.admin-table {
+    margin: 30px auto;
+    width: 90%;
+}
+
+.admin-table__inner {
+    width: 100%;
+    border: 2px solid #eae9e8;
+}
+
+/* テーブルヘッダー */
+.admin-table__header {
+    text-align: left;
+    padding: 10px 30px;
+    background: #8b7969;
+    color: #fff;
+}
+
+.admin-table__header-span {
+    margin-right: 15%;
+}
+
+
+/* テーブル内容 */
+.admin-table__row {
+    border-bottom: 2px solid #eae9e8;
+}
+
+.admin-form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+
+/* input */
+.admin-form__item {
+    display: flex;
+    align-items: center;
+}
+
+.admin-form__item-input {
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+}
+
+
+
+/* 詳細ボタン */
+.admin-form__button {
+    margin-left: 60px;
+    width: 7%;
+    text-align: center;
+    padding: 5px 5px;
+    background-color: #fcfcfc;
+    border: 2px solid #ddccbd;
+}
+.admin-form__button-detail {
+    color: #ddccbd;
+    text-decoration: none;
+    padding: 5px 5px;
+}
+

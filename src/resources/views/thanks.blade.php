@@ -7,10 +7,11 @@
 @section('content')
 <div class="thanks__content">
     <div class="thanks__heading">
-        <h2>お問い合わせありがとうございます</h2>
+        <h2>お問い合わせありがとうございました
+        </h2>
     </div>
     <div class="button">
-        <a class="home__button" href="/">HOME</a>
+    <a class="home__button" href="/">HOME</a>
     </div>
 </div>
 @endsection
