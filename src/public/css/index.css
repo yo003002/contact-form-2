@@ -120,7 +120,7 @@
 
 /* 問い合わせ内容 */
 .form__input--textarea {
-    width: 60%;
+    width: 100%;
 }
 
 .form__input--textarea textarea {
@@ -148,3 +148,4 @@
     border: none;
     cursor: pointer;
 }
+

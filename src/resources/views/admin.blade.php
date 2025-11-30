@@ -11,7 +11,7 @@
     </div>
     <form class="search-form" action="">
         <div class="search-form__item">
-            <input class="search-form__item-input" type="text" value="名前やメールアドレスを入力してください">
+            <input class="search-form__item-input" type="text" placeholder="名前やメールアドレスを入力してください">
             <select class="search-form__item-select--gender select" name="" id="">
                 <option value="">性別</option>
                 <option value="全て">全て</option>
@@ -46,23 +46,25 @@
             </tr>
             <tr class="admin-table__row">
                 <td class="admin-table__item">
+                    @foreach ($contacts as $contact)
                     <form class="admin-form" action="">
                         <div class="admin-form__item">
-                            <input class="admin-form__item-input" type="text">
+                            <input class="admin-form__item-input" type="text" value="{{ $contact['last_name']}} {{ $contact['first_name'] }}">
                         </div>
-                        <div class="admin-form__item input-gender">
-                            <input class="admin-form__item-input" type="text">
-                        </div>
-                        <div class="admin-form__item">
-                            <input class="admin-form__item-input" type="text">
+                        <div class="admin-form__item-input input-gender">
+                            <input class="admin-form__item-input" type="text" value="{{ $contact['gender'] }}">
                         </div>
                         <div class="admin-form__item">
-                            <input class="admin-form__item-input" type="text">
+                            <input class="admin-form__item-input" type="text" value="{{ $contact['email'] }}">
+                        </div>
+                        <div class="admin-form__item">
+                            <input class="admin-form__item-input" type="text" value="{{ $contact['category'] }}">
                         </div>
                         <div class="admin-form__button">
                             <a class="admin-form__button-detail" href="">詳細</a>
                         </div>
                     </form>
+                    @endforeach
                 </td>
             </tr>
         </table>

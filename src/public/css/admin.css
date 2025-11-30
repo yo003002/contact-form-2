@@ -121,6 +121,7 @@
     align-items: center;
     justify-content: space-between;
     padding: 10px 30px;
+    border-bottom: 2px solid#eae9e8;
 }
 
 
@@ -131,9 +132,11 @@
 }
 
 .admin-form__item-input {
+    color: #8b7969;
     box-sizing: border-box;
     border: none;
     outline: none;
+    font-size: 15px;
 }
 
 
