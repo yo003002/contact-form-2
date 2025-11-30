@@ -22,12 +22,17 @@
                     <input type="text" name="first_name"
                     placeholder="例: 太郎" value="{{ old('first_name') }}">
                 </div>
-                <div class="form__error">
-                    @error('last_name')
-                    {{ $message }}
-                    @enderror
-                    @error('first_name')
-                    @enderror
+                <div class="form__errors-wrapper">
+                    <div class="form__error">
+                        @error('last_name')
+                        {{ $message }}
+                        @enderror
+                    </div>
+                    <div class="form__error error-right">
+                        @error('first_name')
+                        {{ $message }}
+                        @enderror
+                    </div>
                 </div>
             </div>
         </div>
@@ -45,10 +50,12 @@
                     <label class="gender-option">
                         <input type="radio" name="gender" value="その他">その他
                     </label>
-                </div class="form__error">
-                @error('gender')
-                {{ $message }}
-                @enderror
+                </div>
+                <div class="form__error">
+                    @error('gender')
+                    {{ $message }}
+                    @enderror
+                </div>
             </div>
         </div>
         <div class="form__group">
@@ -139,6 +146,11 @@
             <div class="form__group-content">
                 <div class="form__input--textarea">
                     <textarea name="detail" placeholder="お問い合わせ内容を記載ください" id=""></textarea>
+                </div>
+                <div class="form__error">
+                    @error('detail')
+                    {{ $message }}
+                    @enderror
                 </div>
             </div>
         </div>

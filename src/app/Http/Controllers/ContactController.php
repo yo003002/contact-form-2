@@ -52,7 +52,7 @@ class ContactController extends Controller
 
     public function admin()
     {
-        $contacts = Contact::all();
+        $contacts = Contact::simplePaginate(7);
 
         return view('admin', compact('contacts'));
     }

@@ -23,6 +23,7 @@
 - Laravel 8.83.8
 - MYSQL 11.8.3
 - nginx 1.21.1
+- fortify
 
 ## ER図
 - ![ER図](image.png)

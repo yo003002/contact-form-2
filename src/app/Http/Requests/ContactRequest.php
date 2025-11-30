@@ -26,6 +26,7 @@ class ContactRequest extends FormRequest
         return [
             //
             'last_name'=> ['required'],
+            'first_name' => ['required'],
             'gender' => ['required'],
             'email' => ['required', 'email'],
             'address' => ['required'],

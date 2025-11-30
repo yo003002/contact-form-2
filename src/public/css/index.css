@@ -53,6 +53,17 @@
     text-align: left;
 }
 
+.form__errors-wrapper {
+    display: flex;
+}
+
+.error-right {
+    margin-left: 100px;
+}
+
+
+
+
 .form__group-content {
     width: 60%;
 }
