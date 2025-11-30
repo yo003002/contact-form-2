@@ -22,5 +22,5 @@ Route::post('/thanks', [ContactController::class, 'store']);
 
 //ログイン・管理画面
 Route::middleware('auth')->group(function () {
-    Route::get('/admin', [SearchController::class, 'admin']);
+    Route::get('/admin', [ContactController::class, 'admin']);
 });
