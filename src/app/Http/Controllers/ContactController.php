@@ -74,8 +74,8 @@ class ContactController extends Controller
             $keyword = $request->keyword;
             $query->where(function($q) use ($keyword) {
                 $q->where('last_name', 'like', "%{$keyword}%")
-                ->orWhere('first_name', 'like', "%%{$keyword}")
-                ->orWhere('email', 'like', "%{!$keyword}%");
+                ->orWhere('first_name', 'like', "%%{$keyword}%")
+                ->orWhere('email', 'like', "%{$keyword}%");
             });
         }
 
@@ -88,7 +88,7 @@ class ContactController extends Controller
         }
 
         if ($request->filled('date')) {
-            $query->where('created_at', $request->date);
+            $query->whereDate('created_at', $request->date);
         }
 
         $contacts = $query->simplePaginate(7)->appends($request->query());
