@@ -87,7 +87,11 @@
                     <span class="hyphen">-</span>
                     <input type="text" name="tel3" maxlength="4" placeholder="5678">
                 </div>
-                <div class="form__error"></div>
+                <div class="form__error">
+                    @error('tel')
+                    {{ $message }}
+                    @enderror
+                </div>
             </div>
         </div>
         <div class="form__group">

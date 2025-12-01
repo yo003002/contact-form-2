@@ -35,6 +35,31 @@ class ContactRequest extends FormRequest
         ];
     }
 
+    protected function withValidator($validator)
+    {
+        $validator->after(function ($validator) {
+
+            $tel1 = $this->input('tel1');
+            $tel2 = $this->input('tel2');
+            $tel3 = $this->input('tel3');
+
+            if (!$tel1 || !$tel2 || !$tel3) {
+                $validator->errors()->add('tel', '電話番号を入力してください');
+                return;
+            }
+
+            if (!ctype_digit($tel1) || !ctype_digit($tel2) || !ctype_digit($tel3)) {
+                $validator->errors()->add('tel', '電話番号は 半角英数字で入力してください');
+                return;
+            }
+
+            if (strlen($tel1) > 5 || strlen($tel2) > 5 || strlen($tel3) > 5) {
+                $validator->errors()->add('tel', '電話番号は 5桁まで数字で入力してください');
+                return;
+            }
+        });
+    }
+
     public function messages()
     {
         return [
