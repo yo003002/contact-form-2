@@ -21,11 +21,11 @@
             </select>
             <select class="search-form__item-select select" name="category" id="">
                 <option value="">お問い合わせの種類</option>
-                <option value="1. 商品のお届けについて">1. 商品のお届けについて</option>
-                <option value="2. 商品の交換について">2. 商品の交換について</option>
-                <option value="3. 商品トラブル">3. 商品トラブル</option>
-                <option value="4. ショップへのお問い合わせ">4. ショップへのお問い合わせ</option>
-                <option value="5. その他">5. その他</option>
+                <option value="1">商品のお届けについて</option>
+                <option value="2">商品の交換について</option>
+                <option value="3">商品トラブル</option>
+                <option value="4">ショップへのお問い合わせ</option>
+                <option value="5">その他</option>
             </select>
             <input class="search-form__item-date select" name="date" type="date">
             <div class="search-form__button">
@@ -58,7 +58,7 @@
                             <input class="admin-form__item-input" type="text" value="{{ $contact->email }}">
                         </div>
                         <div class="admin-form__item">
-                            <input class="admin-form__item-input" type="text" value="{{ $contact->category }}">
+                            <input class="admin-form__item-input" type="text" value="{{ $contact->category->content }}">
                         </div>
                         <div class="admin-form__button">
                             <a class="admin-form__button-detail" href="">詳細</a>

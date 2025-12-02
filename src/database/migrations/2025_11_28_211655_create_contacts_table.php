@@ -22,7 +22,7 @@ class CreateContactsTable extends Migration
             $table->string('tel');
             $table->string('address');
             $table->string('building')->nullable();
-            $table->string('category');
+            $table->foreignID('category_id')->constrained('categories')->cascadeOnDelete();
             $table->text('detail');
             $table->timestamps();
         });

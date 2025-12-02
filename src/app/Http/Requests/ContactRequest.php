@@ -30,7 +30,7 @@ class ContactRequest extends FormRequest
             'gender' => ['required'],
             'email' => ['required', 'email'],
             'address' => ['required'],
-            'category' => ['required'],
+            'category_id' => ['required'],
             'detail' => ['required', 'max:120'],
         ];
     }
@@ -69,7 +69,7 @@ class ContactRequest extends FormRequest
             'email.required' => 'メールアドレスを入力してください',
             'email.email' => 'メールアドレスはメール形式で入力してください',
             'address.required' => '住所を入力してください',
-            'category.required' => 'お問い合わせの種類を選択してください',
+            'category_id.required' => 'お問い合わせの種類を選択してください',
             'detail.required' => 'お問い合わせ内容を入力してください',
             'detail.max' => 'お問い合わせ内容は120文字以内で入力してください',
         ];

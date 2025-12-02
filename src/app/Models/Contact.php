@@ -16,7 +16,12 @@ class Contact extends Model
         'tel',
         'address',
         'building',
-        'category',
+        'category_id',
         'detail'
     ];
+
+    public function category()
+    {
+        return $this->belongsTo(Category::class);
+    }
 }

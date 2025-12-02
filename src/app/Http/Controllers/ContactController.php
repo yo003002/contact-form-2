@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Http\Requests\ContactRequest;
 use App\Models\Contact;
+use App\Models\Category;
 
 class ContactController extends Controller
 {
@@ -20,6 +21,8 @@ class ContactController extends Controller
     {
         $tel = $request->tel1 . $request->tel2 . $request->tel3;
 
+        $category = Category::find($request->category_id);
+
         $contact = [
             'last_name' => $request->last_name,
             'first_name' => $request->first_name,
@@ -28,7 +31,8 @@ class ContactController extends Controller
             'tel' => $tel,
             'address' => $request->address,
             'building' => $request->building,
-            'category' => $request->category,
+            'category_id' => $request->category_id,
+            'category' => $category ? $category->content : '',
             'detail' => $request->detail,
         ];
         return view('confirm', compact('contact'));
@@ -48,7 +52,7 @@ class ContactController extends Controller
             'tel' => $tel,
             'address' => $request->address,
             'building' => $request->building,
-            'category' => $request->category,
+            'category_id' => $request->category_id,
             'detail' => $request->detail,
         ];
         Contact::create($contact);
@@ -84,7 +88,7 @@ class ContactController extends Controller
         }
 
         if ($request->filled('category')) {
-            $query->where('category', $request->category);
+            $query->where('category_id', $request->category);
         }
 
         if ($request->filled('date')) {
