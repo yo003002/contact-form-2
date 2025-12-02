@@ -26,4 +26,4 @@
 - fortify
 
 ## ER図
-- ![ER図](image.png)
+- ![ER図](index.diagram.png)
