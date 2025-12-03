@@ -151,3 +151,29 @@
     padding: 5px 5px;
 }
 
+.pagination {
+    display: flex;
+    justify-content: center;      /* 中央揃え */
+    margin: 20px 0;               /* 上下に余白 */
+}
+
+.pagination .pagination {
+    display: flex;
+    gap: 8px;
+}
+
+.pagination .page-item {
+    list-style: none;
+}
+
+.pagination .page-link {
+    padding: 6px 12px;
+    border: 1px solid #c2b6a3;    /* 見本と似た色 */
+    text-decoration: none;
+    color: #6e5a48;
+}
+
+.pagination .active .page-link {
+    background-color: #c2b6a3;    /* アクティブ背景色 */
+    color: white;
+}

@@ -54,7 +54,8 @@
                 <tr class="confirm-table__row">
                     <th class="confirm-table__header">お問い合わせの種類</th>
                     <td class="confirm-table__text">
-                        <input type="text" value="{{ $contact['category_id'] }}" readonly>
+                        <input type="text" value="{{ $contact['category'] }}" readonly>
+                        <input type="hidden" name="category_id" value="{{ $contact['category_id'] }}">
                     </td>
                 </tr>
                 <tr class="confirm-table__row">
