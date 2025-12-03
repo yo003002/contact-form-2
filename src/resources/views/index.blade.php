@@ -127,13 +127,11 @@
                 <span class="form__label--required">※</span>
             </div>
             <div class="form__input--select beige">
-                <select name="category" id="">
+                <select name="category_id" id="">
                     <option value="">選択してください</option>
-                    <option value="1. 商品のお届けについて">1. 商品のお届けについて</option>
-                    <option value="2. 商品の交換について">2. 商品の交換について</option>
-                    <option value="3. 商品トラブル">3. 商品トラブル</option>
-                    <option value="4. ショップへのお問い合わせ">4. ショップへのお問い合わせ</option>
-                    <option value="5. その他">5. その他</option>
+                        @foreach ($categories as $category)
+                            <option value="{{ $category->id }}">{{ $category->content }}</option>
+                        @endforeach
                 </select>
                 <div class="form__error">
                     @error('category')

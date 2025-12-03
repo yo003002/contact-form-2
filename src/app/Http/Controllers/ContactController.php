@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Http\Requests\ContactRequest;
+use App\Http\Requests\ContactStoreRequest;
 use App\Models\Contact;
 use App\Models\Category;
 
@@ -12,7 +13,8 @@ class ContactController extends Controller
     //入力ページ
     public function index()
     {
-        return view('index');
+        $categories = Category::all();
+        return view('index', compact('categories'));
     }
 
 
@@ -40,16 +42,15 @@ class ContactController extends Controller
 
 
     //確認ページのデータをＤＢに入れて、thanksページ表示
-    public function store(ContactRequest $request)
+    public function store(ContactStoreRequest $request)
     {
-        $tel = $request->tel1 . $request->tel2 . $request->tel3;
 
         $contact = [
             'last_name' => $request->last_name,
             'first_name' => $request->first_name,
             'gender' => $request->gender,
             'email' => $request->email,
-            'tel' => $tel,
+            'tel' => $request->tel,
             'address' => $request->address,
             'building' => $request->building,
             'category_id' => $request->category_id,
@@ -78,7 +79,7 @@ class ContactController extends Controller
             $keyword = $request->keyword;
             $query->where(function($q) use ($keyword) {
                 $q->where('last_name', 'like', "%{$keyword}%")
-                ->orWhere('first_name', 'like', "%%{$keyword}%")
+                ->orWhere('first_name', 'like', "%{$keyword}%")
                 ->orWhere('email', 'like', "%{$keyword}%");
             });
         }
